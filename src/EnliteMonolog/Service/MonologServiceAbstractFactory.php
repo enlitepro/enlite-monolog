@@ -28,7 +28,7 @@ class MonologServiceAbstractFactory implements AbstractFactoryInterface
     /**
      * {@inheritdoc}
      */
-    public function __invoke(ContainerInterface $container, $requestedName, array $options = null)
+    public function __invoke(ContainerInterface $container, $requestedName, ?array $options = null)
     {
         return $this->createLogger($container, $requestedName);
     }
