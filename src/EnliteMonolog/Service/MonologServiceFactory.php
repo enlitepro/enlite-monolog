@@ -30,7 +30,7 @@ class MonologServiceFactory implements FactoryInterface
      * @throws ContainerException
      * @throws ReflectionException
      */
-    public function __invoke(ContainerInterface $container, $requestedName, array $options = null)
+    public function __invoke(ContainerInterface $container, $requestedName, ?array $options = null)
     {
         /** @var MonologOptions $options */
         $options = $container->get('EnliteMonologOptions');
